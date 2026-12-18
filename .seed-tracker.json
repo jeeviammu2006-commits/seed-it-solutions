@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
       "lastSolvedAt": "2026-12-18T01:32:55.145Z"
+    },
+    "Q0.22": {
+      "questionId": "Q0.22",
+      "title": "Print Float in Scientific Notation",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
+      "lastSolvedAt": "2026-12-18T01:33:03.472Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T01:32:55.145Z"
+  "lastSynced": "2026-12-18T01:33:03.472Z"
 }
