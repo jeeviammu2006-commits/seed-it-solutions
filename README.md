@@ -15,11 +15,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
 | 2026-12-18 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) |
 | 2026-12-18 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) |
 | 2026-12-18 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) |
 | 2026-12-18 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) |
-| 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
 | 2026-12-18 | [Q0.13 - Area of a Circle](./Problems/Level-1/Math/Q0.13-area-of-a-circle) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.13-area-of-a-circle) |
 | 2026-12-18 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
 | 2026-12-18 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
