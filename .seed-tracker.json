@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
       "lastSolvedAt": "2026-12-17T23:37:47.467Z"
+    },
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-18T01:32:32.420Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T23:37:47.467Z"
+  "lastSynced": "2026-12-18T01:32:32.420Z"
 }
