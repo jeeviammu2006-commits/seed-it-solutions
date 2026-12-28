@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-32%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-11-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-21-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-33%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-11-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-22-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 21 solutions
+- **PYTHON**: 22 solutions
 - **CODE**: 11 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-28 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
 | 2026-12-27 | [Q0.268 - Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) |
 | 2026-12-24 | [Q0.152 - Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.152-average-of-array-elements) |
 | 2026-12-24 | [Q0.148 - Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
 | 2026-12-18 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-18 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) |
-| 2026-12-18 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (32 Problems)</b></summary>
+<summary><b>Level 1 (33 Problems)</b></summary>
 
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · code
 - [Q0.3 — Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) `Beginner` · code
@@ -78,6 +78,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.148 — Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) `Easy` · python
 - [Q0.152 — Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) `Easy` · python
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · python
+- [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
 
 </details>
 
