@@ -526,14 +526,14 @@
       "questionId": "Q0.228",
       "title": "Second Largest Element in Array",
       "level": 1,
-      "category": "Arrays",
+      "category": "General",
       "difficulty": "Easy",
       "language": "python",
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/Arrays/Q0.228-second-largest-element-in-array",
-      "lastSolvedAt": "2027-01-01T14:39:19.824Z"
+      "folderPath": "Problems/Level-1/General/Q0.228-second-largest-element-in-array",
+      "lastSolvedAt": "2027-01-01T14:41:40.877Z"
     },
     "Q0.207": {
       "questionId": "Q0.207",
@@ -576,5 +576,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T14:41:12.272Z"
+  "lastSynced": "2027-01-01T14:41:40.877Z"
 }
