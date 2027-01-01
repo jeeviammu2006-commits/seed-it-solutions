@@ -547,8 +547,21 @@
       ],
       "folderPath": "Problems/Level-1/Arrays/Q0.207-check-trimorphic-number",
       "lastSolvedAt": "2027-01-01T14:39:29.691Z"
+    },
+    "Q0.179": {
+      "questionId": "Q0.179",
+      "title": "Frequency of Each Digit in a Number",
+      "level": 1,
+      "category": "Arrays",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Arrays/Q0.179-frequency-of-each-digit-in-a-number",
+      "lastSolvedAt": "2027-01-01T14:40:56.014Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T14:39:29.691Z"
+  "lastSynced": "2027-01-01T14:40:56.014Z"
 }
