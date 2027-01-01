@@ -573,8 +573,21 @@
       ],
       "folderPath": "Problems/Level-1/Arrays/Q0.290-armstrong-number-check",
       "lastSolvedAt": "2027-01-01T14:41:12.272Z"
+    },
+    "Q0.240": {
+      "questionId": "Q0.240",
+      "title": "Check Consecutive Elements in Array",
+      "level": 1,
+      "category": "Arrays",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Arrays/Q0.240-check-consecutive-elements-in-array",
+      "lastSolvedAt": "2027-01-01T16:24:16.585Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T14:41:40.877Z"
+  "lastSynced": "2027-01-01T16:24:16.585Z"
 }
