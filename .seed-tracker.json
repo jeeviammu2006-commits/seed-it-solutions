@@ -560,8 +560,21 @@
       ],
       "folderPath": "Problems/Level-1/Arrays/Q0.179-frequency-of-each-digit-in-a-number",
       "lastSolvedAt": "2027-01-01T14:40:56.014Z"
+    },
+    "Q0.290": {
+      "questionId": "Q0.290",
+      "title": "Armstrong Number Check",
+      "level": 1,
+      "category": "Arrays",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Arrays/Q0.290-armstrong-number-check",
+      "lastSolvedAt": "2027-01-01T14:41:12.272Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T14:40:56.014Z"
+  "lastSynced": "2027-01-01T14:41:12.272Z"
 }
