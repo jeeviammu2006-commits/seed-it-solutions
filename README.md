@@ -4,21 +4,22 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-39%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-11-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-40%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-11-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-29-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 28 solutions
+- **PYTHON**: 29 solutions
 - **CODE**: 11 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-01 | [Q0.240 - Check Consecutive Elements in Array](./Problems/Level-1/Arrays/Q0.240-check-consecutive-elements-in-array) | Level 1 | Arrays | `Easy` | python | [View](./Problems/Level-1/Arrays/Q0.240-check-consecutive-elements-in-array) |
+| 2027-01-01 | [Q0.228 - Second Largest Element in Array](./Problems/Level-1/General/Q0.228-second-largest-element-in-array) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.228-second-largest-element-in-array) |
 | 2027-01-01 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/Arrays/Q0.290-armstrong-number-check) | Level 1 | Arrays | `Easy` | python | [View](./Problems/Level-1/Arrays/Q0.290-armstrong-number-check) |
 | 2027-01-01 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/Arrays/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | Arrays | `Easy` | python | [View](./Problems/Level-1/Arrays/Q0.179-frequency-of-each-digit-in-a-number) |
 | 2027-01-01 | [Q0.207 - Check Trimorphic Number](./Problems/Level-1/Arrays/Q0.207-check-trimorphic-number) | Level 1 | Arrays | `Easy` | python | [View](./Problems/Level-1/Arrays/Q0.207-check-trimorphic-number) |
-| 2027-01-01 | [Q0.228 - Second Largest Element in Array](./Problems/Level-1/Arrays/Q0.228-second-largest-element-in-array) | Level 1 | Arrays | `Easy` | python | [View](./Problems/Level-1/Arrays/Q0.228-second-largest-element-in-array) |
 | 2027-01-01 | [Q0.233 - Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) |
 | 2026-12-30 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) |
 | 2026-12-28 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-12-18 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
-| 2026-12-18 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (39 Problems)</b></summary>
+<summary><b>Level 1 (40 Problems)</b></summary>
 
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · code
 - [Q0.3 — Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) `Beginner` · code
@@ -80,8 +80,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.174 — Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) `Easy` · python
 - [Q0.179 — Frequency of Each Digit in a Number](./Problems/Level-1/Arrays/Q0.179-frequency-of-each-digit-in-a-number) `Easy` · python
 - [Q0.207 — Check Trimorphic Number](./Problems/Level-1/Arrays/Q0.207-check-trimorphic-number) `Easy` · python
-- [Q0.228 — Second Largest Element in Array](./Problems/Level-1/Arrays/Q0.228-second-largest-element-in-array) `Easy` · python
+- [Q0.228 — Second Largest Element in Array](./Problems/Level-1/General/Q0.228-second-largest-element-in-array) `Easy` · python
 - [Q0.233 — Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) `Easy` · python
+- [Q0.240 — Check Consecutive Elements in Array](./Problems/Level-1/Arrays/Q0.240-check-consecutive-elements-in-array) `Easy` · python
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · python
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
 - [Q0.290 — Armstrong Number Check](./Problems/Level-1/Arrays/Q0.290-armstrong-number-check) `Easy` · python
